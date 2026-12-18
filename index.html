@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0e1116"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Journal">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<title>Trading Journal</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'><path fill='%2381c4ff' d='M2 28 10 2h5L7 28z'/><path fill='%231c69d4' d='M10 28 18 2h5l-8 26z'/><path fill='%23e7222e' d='M18 28 26 2h4l-8 26z'/></svg>">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="car" aria-hidden="true"></div>
+<header>
+  <a class="brand" href="#overview"><svg viewBox="0 0 30 30" aria-hidden="true"><path fill="#81c4ff" d="M2 28 10 2h5L7 28z"/><path fill="#1c69d4" d="M10 28 18 2h5l-8 26z"/><path fill="#e7222e" d="M18 28 26 2h4l-8 26z"/></svg>Trading Journal</a>
+  <nav aria-label="Main"><a href="#overview">Overview</a><a href="#nasdaq">Nasdaq</a><a href="#journal">Journal</a><a href="#backtest">Backtest</a><a href="#settings">Settings</a></nav>
+  <button class="primary" data-act="new">New entry</button>
+</header>
+<main>
+  <section id="v-overview" hidden></section>
+  <section id="v-nasdaq" hidden></section>
+  <section id="v-journal" hidden></section>
+  <section id="v-backtest" hidden></section>
+  <section id="v-settings" hidden></section>
+</main>
+<dialog id="editor" aria-label="Journal entry"></dialog>
+<div id="tip" hidden></div><div id="toast" role="status" aria-live="polite"></div>
+<script src="vendor/supabase.js"></script>
+<script type="module" src="app.js"></script>
+</body></html>
